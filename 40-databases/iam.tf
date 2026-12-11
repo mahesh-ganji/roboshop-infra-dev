@@ -1,6 +1,5 @@
 resource "aws_iam_role" "mysqlrole" {
     name = local.mysql_role_name  #Roboshop-Dev-Mysql-Role
-    tags = merge(var.tags,local.common_tags)
     assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -14,9 +13,9 @@ resource "aws_iam_role" "mysqlrole" {
       },
     ]
   })
-  tags_all = merge(
+  tags = merge(
     { Name = local.mysql_role_name},
-     local.common_tags
+     local.common_tags,var.tags
   )
 
 }
