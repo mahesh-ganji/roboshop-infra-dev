@@ -15,3 +15,14 @@ This Repository is to Implement Roboshop Project
 | 80-components | This is used to create roboshop components using the Module |
 | 90-cloudfront | This is used to create the cloudfront  |
 |95-vpn | This is used to create the vpn to access by developers |
+
+# To execute This Project we can execute multiple folders at a time by using the command 
+=======================================================================================
+
+ for i in 00-vpc/ 10-sg/ 20-sg-rules 30-bastion/ ; do cd $i ; terraform init ; terraform apply --auto-approve ; cd .. ; done
+
+Once Bastion instance Deployed , login into instance and clone the roboshop-infra-dev project , run the terraform project from there
+
+
+   
+    
