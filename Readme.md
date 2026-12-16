@@ -23,7 +23,7 @@ This Repository is to Implement Roboshop Project
 
 # Once Bastion instance Deployed , login into instance and clone the roboshop-infra-dev project , run the terraform commands
 
-**for i in 40-databases/ 50-backend-alb 60-acm/ 70-frontend-alb/ 80-components/ 90-cloudfront/ 95-vpn/ ; terraform init ; terraform apply --auto-approve ; cd .. ; done**
+**for i in 40-databases/ 50-backend-alb 60-acm/ 70-frontend-alb/ 80-components/ 90-cloudfront/ 95-vpn/ ; do cd $i ; terraform init ; terraform apply --auto-approve ; cd .. ; done**
 
 
    

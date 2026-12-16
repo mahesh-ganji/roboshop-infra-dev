@@ -5,7 +5,7 @@ env=$2
 app_version=$3
 dnf install ansible -y
 cd /home/ec2-user
-rm -rf ansible-roboshop-roles-automation
+rm -rf ansible-roboshop-roles-automation-tf
 git clone https://github.com/mahesh-ganji/ansible-roboshop-roles-automation-tf.git
 cd ansible-roboshop-roles-automation
 git pull
